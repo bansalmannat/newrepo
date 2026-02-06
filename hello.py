@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 print("Namaskar")
 a=10
 b=[1,2,3,4,5]
@@ -7,3 +8,5 @@ for i in range(5):
     print(i)
 hellooooo
 String = "Hello World"
+=======
+>>>>>>> parent of 7f0ec6d (feature1)
